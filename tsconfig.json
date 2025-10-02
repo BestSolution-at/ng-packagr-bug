@@ -1,0 +1,56 @@
+/* To learn more about Typescript configuration file: https://www.typescriptlang.org/docs/handbook/tsconfig-json.html. */
+/* To learn more about Angular compiler options: https://angular.dev/reference/configs/angular-compiler-options. */
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "paths": {
+      "my-lib-a": [
+        "./dist/my-lib-a"
+      ],
+      "my-lib-b": [
+        "./dist/my-lib-b"
+      ]
+    },
+    "baseUrl": "./",
+    "sourceMap": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "preserve"
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "typeCheckHostBindings": true,
+    "strictTemplates": true
+  },
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/my-lib-a/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/my-lib-a/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/my-lib-b/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/my-lib-b/tsconfig.spec.json"
+    }
+  ]
+}

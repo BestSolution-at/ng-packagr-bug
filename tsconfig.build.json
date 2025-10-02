@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "my-lib-a": ["dist/my-lib-a"],
+      "my-lib-b": ["dist/my-lib-b"],
+    }
+  }
+}
